@@ -1,23 +1,24 @@
-<a href="https://github.com/divyanshis654">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:7c3aed,100:06b6d4&height=200&section=header&text=Divyanshi%20Singh&fontColor=ffffff&fontSize=50&fontAlignY=38&desc=AI%20/%20ML%20Engineer&descSize=20&descAlignY=58&animation=fadeIn" alt="Divyanshi Singh" />
-</a>
-
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=19&pause=1200&color=8B7CF6&center=true&vCenter=true&width=620&lines=I+turn+messy+data+into+decisions;Machine+Learning+%C2%B7+Data+Analytics+%C2%B7+Python;Patent+holder+%C2%B7+PGCP-AI+%40+C-DAC" alt="Typing SVG" />
+  <img src="https://user-images.githubusercontent.com/74038190/213760677-e45ca5f7-d1aa-4c2c-91e0-573819287304.gif" width="100%" alt="header" />
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Machine%20Learning-8B7CF6?style=flat-square&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Based%20in-Navi%20Mumbai%2C%20India-22D3EE?style=flat-square&labelColor=0d1117" />
-  <img src="https://komarev.com/ghpvc/?username=divyanshis654&style=flat-square&color=8B7CF6&label=Profile+views&labelColor=0d1117" />
-  <img src="https://user-images.githubusercontent.com/74038190/206662607-d9e7591e-bbf9-42f9-9386-29efc927bc16.gif" width="34" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Pacifico&size=44&pause=100000&color=C084FC&center=true&vCenter=true&width=600&height=80&lines=Divyanshi+Singh" alt="Divyanshi Singh" />
 </div>
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Quicksand&weight=600&size=20&pause=1200&color=F472B6&center=true&vCenter=true&width=620&lines=I+turn+messy+data+into+decisions;Machine+Learning+%C2%B7+Data+Analytics+%C2%B7+Python;Patent+holder+%C2%B7+PGCP-AI+%40+C-DAC" alt="tagline" />
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Machine%20Learning-C084FC?style=flat-square&labelColor=1a1b27" />
+  <img src="https://img.shields.io/badge/Based%20in-Navi%20Mumbai%2C%20India-F472B6?style=flat-square&labelColor=1a1b27" />
+  <img src="https://komarev.com/ghpvc/?username=divyanshis654&style=flat-square&color=C084FC&label=Profile+views&labelColor=1a1b27" />
+</div>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" />
 
 ## About
-
-<img align="right" width="320" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" />
 
 - Computer Science graduate from **MIT World Peace University, Pune**
 - Pursuing a **Post Graduate Certificate in AI (PGCP-AI)** at **C-DAC, Navi Mumbai**
@@ -26,9 +27,7 @@
 - Class Communication Representative for the C-DAC AI batch · Microsoft Power BI certified
 - Off the clock, you'll find me with a book or music on
 
-<br clear="both" />
-
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" />
 
 ## Tech stack
 
@@ -55,7 +54,7 @@
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" />
 
 ## Featured projects
 
@@ -85,7 +84,7 @@
   </tr>
 </table>
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" />
 
 ## Contribution arcade
 
@@ -97,24 +96,24 @@
   </picture>
 </div>
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" />
 
 ## GitHub stats
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=divyanshis654&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&title_color=8B7CF6&icon_color=22D3EE" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyanshis654&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8B7CF6" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=divyanshis654&show_icons=true&hide_border=true&count_private=true&bg_color=1a1b27&title_color=F472B6&icon_color=C084FC&text_color=c9d1d9" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyanshis654&layout=compact&hide_border=true&bg_color=1a1b27&title_color=F472B6&text_color=c9d1d9" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=divyanshis654&theme=tokyonight&hide_border=true&background=0d1117&ring=8B7CF6&fire=22D3EE&currStreakLabel=8B7CF6" alt="GitHub streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=divyanshis654&hide_border=true&background=1a1b27&ring=F472B6&fire=C084FC&currStreakLabel=F472B6&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak" />
 </div>
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" />
 
 ## Let's connect
 
 <a href="https://linkedin.com/in/divyanshis0654"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:divyanshis0654@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+<a href="mailto:divyanshis0654@gmail.com"><img src="https://img.shields.io/badge/Email-F472B6?style=flat-square&logo=gmail&logoColor=white" /></a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:7c3aed,100:4f46e5&height=100&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F472B6,50:C084FC,100:A78BFA&height=100&section=footer" />
