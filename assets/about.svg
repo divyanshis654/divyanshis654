@@ -1,0 +1,19 @@
+<svg width="860" height="258" viewBox="0 0 860 258" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="About Divyanshi Singh">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F472B6"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="858" height="256" rx="18" fill="#1a1b27" stroke="#2d2b55" stroke-width="1.5"/>
+  <rect x="26" y="26" width="5" height="206" rx="2.5" fill="url(#accent)"/>
+  <g font-family="'DejaVu Sans','Segoe UI',Verdana,sans-serif" font-size="17">
+    <g fill="#F472B6"><circle cx="54" cy="46" r="3.5"/><circle cx="54" cy="82" r="3.5"/><circle cx="54" cy="118" r="3.5"/><circle cx="54" cy="154" r="3.5"/><circle cx="54" cy="190" r="3.5"/><circle cx="54" cy="226" r="3.5"/></g>
+    <text x="72" y="51" fill="#c9d1d9">Computer Science graduate — <tspan fill="#F472B6" font-weight="bold">MIT-WPU, Pune</tspan></text>
+    <text x="72" y="87" fill="#c9d1d9">Pursuing <tspan fill="#C084FC" font-weight="bold">PGCP-AI</tspan> at C-DAC, Navi Mumbai</text>
+    <text x="72" y="123" fill="#c9d1d9">Software Developer Intern at <tspan fill="#C084FC" font-weight="bold">OmneVu</tspan> — production CBAM compliance platform</text>
+    <text x="72" y="159" fill="#c9d1d9">Co-inventor on a <tspan fill="#F472B6" font-weight="bold">granted Indian patent</tspan> (No. 606449) — wearable health tech</text>
+    <text x="72" y="195" fill="#c9d1d9">Class Representative, C-DAC AI batch · <tspan fill="#C084FC" font-weight="bold">Power BI certified</tspan></text>
+    <text x="72" y="231" fill="#c9d1d9">Off the clock — books and music</text>
+  </g>
+</svg>

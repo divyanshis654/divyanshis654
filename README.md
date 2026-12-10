@@ -20,12 +20,9 @@
 
 ## About
 
-- Computer Science graduate from **MIT World Peace University, Pune**
-- Pursuing a **Post Graduate Certificate in AI (PGCP-AI)** at **C-DAC, Navi Mumbai**
-- Software Developer Intern at **OmneVu** — primary developer on a production CBAM carbon-compliance platform
-- Co-inventor on a **granted Indian patent** (No. 606449) for a wearable health-recommendation system
-- Class Communication Representative for the C-DAC AI batch · Microsoft Power BI certified
-- Off the clock, you'll find me with a book or music on
+<div align="center">
+  <img src="https://raw.githubusercontent.com/divyanshis654/divyanshis654/main/assets/about.png" width="100%" alt="About Divyanshi Singh" />
+</div>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" />
 
