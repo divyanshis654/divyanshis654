@@ -10,11 +10,14 @@
   <img src="https://img.shields.io/badge/Focus-AI%20%26%20Machine%20Learning-8B7CF6?style=flat-square&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/Based%20in-Navi%20Mumbai%2C%20India-22D3EE?style=flat-square&labelColor=0d1117" />
   <img src="https://komarev.com/ghpvc/?username=divyanshis654&style=flat-square&color=8B7CF6&label=Profile+views&labelColor=0d1117" />
+  <img src="https://user-images.githubusercontent.com/74038190/206662607-d9e7591e-bbf9-42f9-9386-29efc927bc16.gif" width="34" />
 </div>
 
-<br/>
+<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
 
 ## About
+
+<img align="right" width="320" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" />
 
 - Computer Science graduate from **MIT World Peace University, Pune**
 - Pursuing a **Post Graduate Certificate in AI (PGCP-AI)** at **C-DAC, Navi Mumbai**
@@ -22,6 +25,10 @@
 - Co-inventor on a **granted Indian patent** (No. 606449) for a wearable health-recommendation system
 - Class Communication Representative for the C-DAC AI batch · Microsoft Power BI certified
 - Off the clock, you'll find me with a book or music on
+
+<br clear="both" />
+
+<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
 
 ## Tech stack
 
@@ -47,6 +54,8 @@
 <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+
+<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
 
 ## Featured projects
 
@@ -76,6 +85,8 @@
   </tr>
 </table>
 
+<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
+
 ## Contribution arcade
 
 <div align="center">
@@ -85,6 +96,8 @@
     <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/divyanshis654/divyanshis654/output/pacman-contribution-graph-dark.svg" width="100%" />
   </picture>
 </div>
+
+<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
 
 ## GitHub stats
 
@@ -96,6 +109,8 @@
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=divyanshis654&theme=tokyonight&hide_border=true&background=0d1117&ring=8B7CF6&fire=22D3EE&currStreakLabel=8B7CF6" alt="GitHub streak" />
 </div>
+
+<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
 
 ## Let's connect
 
